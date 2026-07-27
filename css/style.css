@@ -17,6 +17,7 @@ body {
     padding: 1rem 5%;
     background-color: #1a365d;
     color: white;
+    flex-wrap: wrap;
 }
 
 .logo h1 {
