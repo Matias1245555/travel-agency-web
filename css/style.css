@@ -253,6 +253,58 @@ footer {
     text-decoration: underline;
 }
 
+#hoteles-resultado {
+    padding: 3rem 5%;
+    background-color: #f7fafc;
+}
+
+#hoteles-resultado h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #1a365d;
+}
+
+.hotel-card {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hotel-ubicacion {
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+.hotel-descripcion {
+    color: #4a5568;
+    margin: 0.5rem 0;
+}
+
+.hotel-estrellas {
+    color: #f6ad55;
+    font-size: 1.2rem;
+}
+
+.btn-reservar-hotel {
+    padding: 0.7rem 1.5rem;
+    background-color: #38a169;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-reservar-hotel:hover {
+    background-color: #2f855a;
+}
+
 .loading {
     text-align: center;
     padding: 2rem;
